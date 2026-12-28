@@ -3,7 +3,7 @@
   <h1>Telegraphica</h1>
   <p><b>For the Intel Macs that still have plenty of life left in them.</b></p>
   <p>
-    <img src="https://img.shields.io/badge/version-0.6.6.3-2784c5" alt="Version 0.6.6.3" />
+    <img src="https://img.shields.io/badge/version-0.6.7-2784c5" alt="Version 0.6.7" />
     <img src="https://img.shields.io/badge/status-open%20beta-55a96b" alt="Open beta" />
     <img src="https://img.shields.io/badge/Mac%20OS%20X-10.8%E2%80%9310.13-silver" alt="OS X 10.8 through macOS 10.13" />
     <img src="https://img.shields.io/badge/appearance-Classic%20%2B%20Aqua-6a71c5" alt="Classic and Aqua" />
@@ -57,6 +57,18 @@ It brings everyday conversations to older hardware, with a choice of
 
 Telegraphica is an **open beta**. Some features have limitations on older
 systems, and there are still rough edges to improve.
+
+## New in 0.6.7
+
+- Search settings by name, and return to the last forum topic you opened.
+- Browse saved GIFs or search in a separate tab, with an attachment preview before sending. If a search stalls, retry the page without losing your place. Visible previews retry once automatically.
+- Download the original photo or share the displayed message directly from the media viewer, including individual album items, subject to Telegram's content restrictions.
+- Choose captions above or below photos, GIFs and albums on supported TDLib runtimes.
+- Enable an optional local app lock with manual and idle locking. It hides the interface and suppresses message notifications while locked; it does not encrypt every application file.
+- Fixed a crash after sending attachments, voice messages or polls. Late confirmations no longer move another conversation.
+- Update checks now explain when signed release information has expired.
+
+[Read the 0.6.7 release notes](https://github.com/MiChiRose/telegraphica/releases/tag/v0.6.7).
 
 ## New in 0.6.6.3
 
@@ -176,8 +188,8 @@ One application covers **OS X 10.8–macOS 10.13, Intel x86_64**.
 
 | Download | What to choose |
 | --- | --- |
-| [0.6.6.3 DMG installer](https://github.com/MiChiRose/telegraphica/releases/download/v0.6.6.3/Telegraphica-v0.6.6.3-macos10.8-10.13-x86_64.dmg) | Open it and drag Telegraphica into Applications. |
-| [0.6.6.3 application ZIP](https://github.com/MiChiRose/telegraphica/releases/download/v0.6.6.3/Telegraphica-v0.6.6.3-macos10.8-10.13-x86_64.app.zip) | The same application in a ZIP archive. |
+| [0.6.7 DMG installer](https://github.com/MiChiRose/telegraphica/releases/download/v0.6.7/Telegraphica-v0.6.7-macos10.8-10.13-x86_64.dmg) | Open it and drag Telegraphica into Applications. |
+| [0.6.7 application ZIP](https://github.com/MiChiRose/telegraphica/releases/download/v0.6.7/Telegraphica-v0.6.7-macos10.8-10.13-x86_64.app.zip) | The same application in a ZIP archive. |
 | [Release notes and SHA-256 checksums](https://github.com/MiChiRose/telegraphica/releases/latest) | Read about the update and verify your download. |
 
 If macOS blocks first launch, Control-click the application and choose **Open**.
@@ -190,8 +202,9 @@ for attachment are not preserved as draft uploads.
 ## Staying up to date
 
 While running, Telegraphica checks for updates once an hour and adds an
-indicator in Settings when an update is available. Updates are not installed
-automatically. You can also choose **Settings → Check for updates**.
+indicator in Settings when an update is available. Aqua also shows a banner
+below the toolbar, with a shortcut to Updates and an option to postpone it
+for a day. Updates are not installed automatically. You can also choose **Settings → Check for updates**.
 
 The public repository contains project information, README illustrations,
 ready-to-use application releases, and Workshop downloads. Source code and
